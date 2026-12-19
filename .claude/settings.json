@@ -2,6 +2,7 @@
   "skillOverrides": {
     "code-review": "on",
     "android-setup": "on",
-    "project-skill-trim": "off"
+    "project-skill-trim": "off",
+    "blast-install": "off"
   }
 }
